@@ -1,0 +1,27 @@
+# 敏感配置
+.env
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 运行输出（数据、报告、模型）
+a_share_out/*
+!a_share_out/.gitkeep
+market_analysis/*
+!market_analysis/.gitkeep
+lstm_models/
+lstm_plots/
+norm_params/
+batch_predictions/
+hybrid_predictions/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
